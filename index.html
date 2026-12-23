@@ -1,185 +1,78 @@
 <!DOCTYPE html>
+
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>리스크관리실 업무 대쉬보드</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
-    <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>리스크관리실 업무 대시보드</title>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" rel="stylesheet"/>
+<style>
         body { font-family: 'Pretendard', sans-serif; background-color: #f8fafc; }
     </style>
 </head>
 <body class="text-slate-800 min-h-screen flex flex-col justify-between">
-    
-    <header class="bg-white border-b border-slate-200 py-5 px-8 shadow-xs">
-        <div class="max-w-7xl mx-auto flex justify-between items-center">
-            <div>
-                <h1 class="text-xl font-bold text-slate-900 tracking-tight">리스크관리실 업무 대쉬보드</h1>
-                <p class="text-xs text-slate-500 mt-0.5">주요 업무 문서 및 구글 시트 통합 링크 포털(내부자료는 공유된 직원만 접속가능)</p>
-            </div>
-            <div class="bg-blue-50 text-blue-700 px-3 py-1 rounded-full text-xs font-semibold border border-blue-100">
-                AI Express UI v1.0
-            </div>
-        </div>
-    </header>
-    
-    <main class="max-w-7xl mx-auto w-full px-6 py-8 flex-grow">
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
-            
-            <a href="https://docs.google.com/spreadsheets/d/1yzk58S_hJvwvyuuAxoHMO_SLZmHlSY-78XTF1EOQaU0/edit?usp=sharing" target="_blank" class="group bg-white border border-slate-200 rounded-xl p-4.5 shadow-xs hover:shadow-md hover:border-emerald-400 transition-all duration-300 transform hover:-translate-y-0.5 flex flex-col justify-between">
-                <div>
-                    <div class="w-10 h-10 bg-emerald-50 rounded-lg flex items-center justify-center text-emerald-600 mb-3 group-hover:scale-105 transition-transform">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
-                    </div>
-                    <h3 class="text-base font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">A&F 현장조사</h3>
-                    <p class="text-xs text-slate-500 mt-1.5 leading-relaxed"><span class="font-bold text-slate-700">&lt;보상심사팀&gt;</span>에서 관리하는 구글 시트입니다.</p>
-                </div>
-                <div class="text-[11px] text-slate-400 mt-4 flex items-center justify-between border-t border-slate-50 pt-2">
-                    <span>구글시트 이동 🔗</span>
-                    <span class="font-medium text-emerald-600 bg-emerald-50 px-1.5 py-0.5 rounded">월1회</span>
-                </div>
-            </a>
-            
-            <div class="group bg-white border border-slate-200 rounded-xl p-4.5 shadow-xs hover:shadow-md hover:border-amber-400 transition-all duration-300 transform hover:-translate-y-0.5 flex flex-col justify-between">
-                <div>
-                    <div class="w-10 h-10 bg-amber-50 rounded-lg flex items-center justify-center text-amber-600 mb-3 group-hover:scale-105 transition-transform">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
-                    </div>
-                    <h3 class="text-base font-bold text-slate-900 group-hover:text-amber-700 transition-colors">하자관련 공문 샘플</h3>
-                    <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">자주 쓰이는 기안문 예시 양식입니다.</p>
-                </div>
-                <div class="mt-4 pt-2 border-t border-slate-50 flex items-center justify-between gap-1.5">
-                    <a href="https://drive.google.com/file/d/10J827ct9ZntuylwgXDp4zyRMFIycLnGm/view?usp=drive_link" target="_blank" class="text-[11px] font-semibold text-amber-700 bg-amber-50 hover:bg-amber-100 px-2.5 py-1.5 rounded-lg transition-colors flex items-center gap-1">
-                        📥 HWP 다운
-                    </a>
-                    <a href="https://drive.google.com/file/d/1TO-mCTYzWudcZdzWJ_pc48VtBLUWdgXz/view?usp=drive_link" target="_blank" class="text-[11px] font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 px-2.5 py-1.5 rounded-lg transition-colors flex items-center gap-1">
-                        📄 PDF 보기
-                    </a>
-                </div>
-            </div>
-
-            <a href="https://drive.google.com/file/d/1BsuMYuZI8QvIPLM3V1YX6vLBDshbnxEl/view?usp=drive_link" target="_blank" class="group bg-white border border-slate-200 rounded-xl p-4.5 shadow-xs hover:shadow-md hover:border-indigo-400 transition-all duration-300 transform hover:-translate-y-0.5 flex flex-col justify-between">
-                <div>
-                    <div class="w-10 h-10 bg-indigo-50 rounded-lg flex items-center justify-center text-indigo-600 mb-3 group-hover:scale-105 transition-transform">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
-                    </div>
-                    <h3 class="text-base font-bold text-slate-900 group-hover:text-indigo-700 transition-colors">시중 노임 단가</h3>
-                    <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">2026년 건설업 임금실태 보고서 내용.</p>
-                </div>
-                <div class="text-[11px] text-slate-400 mt-4 flex items-center justify-between border-t border-slate-50 pt-2">
-                    <span>바로보기 🔗</span>
-                    <span class="font-medium text-indigo-600 bg-indigo-50 px-1.5 py-0.5 rounded">2026년 상반기</span>
-                </div>
-            </a>
-
-            <a href="https://drive.google.com/drive/folders/1yfXrho00Yf0iTmSOFf7nfLiBCJYK5mZI?usp=drive_link" target="_blank" class="group bg-white border border-slate-200 rounded-xl p-4.5 shadow-xs hover:shadow-md hover:border-purple-400 transition-all duration-300 transform hover:-translate-y-0.5 flex flex-col justify-between">
-                <div>
-                    <div class="w-10 h-10 bg-purple-50 rounded-lg flex items-center justify-center text-purple-600 mb-3 group-hover:scale-105 transition-transform">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"></path></svg>
-                    </div>
-                    <h3 class="text-base font-bold text-slate-900 group-hover:text-purple-700 transition-colors">청구금액비교내역서 양식</h3>
-                    <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">비교 검토 데이터 엑셀 폴더입니다.</p>
-                </div>
-                <div class="text-[11px] text-slate-400 mt-4 flex items-center justify-between border-t border-slate-50 pt-2">
-                    <span>📥EXCEL 다운 📁</span>
-                    <span class="font-medium text-purple-600 bg-purple-50 px-1.5 py-0.5 rounded">양식2건</span>
-                </div>
-            </a>
+<header class="bg-white border-b border-slate-200 py-5 px-8 shadow-xs">
+<div class="max-w-7xl mx-auto flex justify-between items-center">
+<div>
+<h1 class="text-xl font-bold text-slate-900 tracking-tight">리스크관리실 업무 대시보드</h1>
+<p class="text-xs text-slate-500 mt-0.5">주요 업무 및 개인 업무관리 통합 포털 (접근 권한이 있는 직원만 이용 가능)</p>
+</div>
+<div class="bg-blue-50 text-blue-700 px-3 py-1 rounded-full text-xs font-semibold border border-blue-100">AI Express UI v1.1</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto w-full px-6 py-8 flex-grow">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+<a class="group bg-white border border-slate-200 rounded-xl p-4.5 shadow-xs hover:shadow-md hover:border-emerald-400 transition-all duration-300 transform hover:-translate-y-0.5 flex flex-col justify-between" href="https://docs.google.com/spreadsheets/d/1yzk58S_hJvwvyuuAxoHMO_SLZmHlSY-78XTF1EOQaU0/edit?usp=sharing" rel="noopener noreferrer" target="_blank">
+<div>
+<div class="w-10 h-10 bg-emerald-50 rounded-lg flex items-center justify-center text-emerald-600 mb-3 group-hover:scale-105 transition-transform">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</div>
+<h3 class="text-base font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">A&amp;F 현장조사</h3>
+<p class="text-xs text-slate-500 mt-1.5 leading-relaxed"><span class="font-bold text-slate-700">&lt;보상심사팀&gt;</span>에서 관리하는 구글 시트입니다.</p>
+</div>
+<div class="text-[11px] text-slate-400 mt-4 flex items-center justify-between border-t border-slate-50 pt-2">
+<span>구글시트 이동 🔗</span>
+<span class="font-medium text-emerald-600 bg-emerald-50 px-1.5 py-0.5 rounded">월1회</span>
+</div>
+</a>
 
 
-            <a href="https://drive.google.com/file/d/1BZUQ-ErnrPp4tc_v5Pu1hGpHWA08gVGa/view?usp=drive_link" target="_blank" class="group bg-white border border-slate-200 rounded-xl p-4.5 shadow-xs hover:shadow-md hover:border-teal-400 transition-all duration-300 transform hover:-translate-y-0.5 flex flex-col justify-between">
-                <div>
-                    <div class="w-10 h-10 bg-teal-50 rounded-lg flex items-center justify-center text-teal-600 mb-3 group-hover:scale-105 transition-transform">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
-                    </div>
-                    <h3 class="text-base font-bold text-slate-900 group-hover:text-teal-700 transition-colors">지급 및 지분취득 매뉴얼</h3>
-                    <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">보증지급 청구 업무 절차 지침서입니다.</p>
-                </div>
-                <div class="text-[11px] text-slate-400 mt-4 flex items-center justify-between border-t border-slate-50 pt-2">
-                    <span>매뉴얼 보기 🔗</span>
-                    <span class="font-medium text-teal-600 bg-teal-50 px-1.5 py-0.5 rounded">지침서</span>
-                </div>
-            </a>
-
-            <a href="https://drive.google.com/file/d/1KnAg_weI9jJM09NvHYYszra_6to-dqaW/view?usp=drive_link" target="_blank" class="group bg-white border border-slate-200 rounded-xl p-4.5 shadow-xs hover:shadow-md hover:border-indigo-400 transition-all duration-300 transform hover:-translate-y-0.5 flex flex-col justify-between">
-                <div>
-                    <div class="w-10 h-10 bg-indigo-50 rounded-lg flex items-center justify-center text-indigo-600 mb-3 group-hover:scale-105 transition-transform">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
-                    </div>
-                    <h3 class="text-base font-bold text-slate-900 group-hover:text-indigo-700 transition-colors">통합업무지침(2025.12.30)</h3>
-                    <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">최신 통합 업무 관리 지침입니다.</p>
-                </div>
-                <div class="text-[11px] text-slate-400 mt-4 flex items-center justify-between border-t border-slate-50 pt-2">
-                    <span>지침서 보기 🔗</span>
-                    <span class="font-medium text-indigo-600 bg-indigo-50 px-1.5 py-0.5 rounded">지침서</span>
-                </div>
-            </a>
-
-            <a href="https://drive.google.com/file/d/1sJF2Qr-6JkTX_Xy4I7MidwtfjEhasABC/view?usp=drive_link" target="_blank" class="group bg-white border border-slate-200 rounded-xl p-4.5 shadow-xs hover:shadow-md hover:border-rose-400 transition-all duration-300 transform hover:-translate-y-0.5 flex flex-col justify-between">
-                <div>
-                    <div class="w-10 h-10 bg-rose-50 rounded-lg flex items-center justify-center text-rose-600 mb-3 group-hover:scale-105 transition-transform">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
-                    </div>
-                    <h3 class="text-base font-bold text-slate-900 group-hover:text-rose-700 transition-colors">업무매뉴얼</h3>
-                    <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">리스크관리실 업무 실무 매뉴얼입니다.</p>
-                </div>
-                <div class="text-[11px] text-slate-400 mt-4 flex items-center justify-between border-t border-slate-50 pt-2">
-                    <span>매뉴얼 보기 🔗</span>
-                    <span class="font-medium text-rose-600 bg-rose-50 px-1.5 py-0.5 rounded">지침서</span>
-                </div>
-            </a>
-
-            <div class="border border-dashed border-slate-200 bg-slate-50/30 rounded-xl p-4.5 flex flex-col items-center justify-center text-center text-slate-400 min-h-[155px]">
-                <svg class="w-6 h-6 mb-1 stroke-slate-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"></path></svg>
-                <span class="text-xs font-medium">추가 예정</span>
-            </div>
 
 
-            <a href="https://docs.google.com/spreadsheets/d/1COytUD5wETOzDP7FfGuYCg26qqYCMYnSaQR2Ou0tPu4/edit?usp=sharing" target="_blank" class="group bg-white border border-slate-200 rounded-xl p-4.5 shadow-xs hover:shadow-md hover:border-blue-400 transition-all duration-300 transform hover:-translate-y-0.5 flex flex-col justify-between">
-                <div>
-                    <div class="w-10 h-10 bg-blue-50 rounded-lg flex items-center justify-center text-blue-600 mb-3 group-hover:scale-105 transition-transform">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 3.055A9.003 9.003 0 1020.945 13H11V3.055z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z"></path></svg>
-                    </div>
-                    <h3 class="text-base font-bold text-slate-900 group-hover:text-blue-700 transition-colors">Responding등 추출</h3>
-                    <p class="text-xs text-slate-500 mt-1.5 leading-relaxed"><span class="font-bold text-slate-700">&lt;신용관리팀&gt;</span>에서 추출 관리하는 구글 시트입니다.</p>
-                </div>
-                <div class="text-[11px] text-slate-400 mt-4 flex items-center justify-between border-t border-slate-50 pt-2">
-                    <span>구글시트 이동 🔗</span>
-                    <span class="font-medium text-blue-600 bg-blue-50 px-1.5 py-0.5 rounded">월1회</span>
-                </div>
-            </a>
 
-            <div class="border border-dashed border-slate-200 bg-slate-50/30 rounded-xl p-4.5 flex flex-col items-center justify-center text-center text-slate-400 min-h-[155px]">
-                <svg class="w-6 h-6 mb-1 stroke-slate-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"></path></svg>
-                <span class="text-xs font-medium">추가 예정</span>
-            </div>
 
-            <div class="border border-dashed border-slate-200 bg-slate-50/30 rounded-xl p-4.5 flex flex-col items-center justify-center text-center text-slate-400 min-h-[155px]">
-                <svg class="w-6 h-6 mb-1 stroke-slate-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"></path></svg>
-                <span class="text-xs font-medium">추가 예정</span>
-            </div>
 
-            <a href="https://docs.google.com/spreadsheets/d/1hQOhuW3PChbD_VAgpyEyy19zVoljIq2tO5pss2m4b20/edit?usp=drive_link" target="_blank" class="group bg-white border border-slate-200 rounded-xl p-4.5 shadow-xs hover:shadow-md hover:border-emerald-500 transition-all duration-300 transform hover:-translate-y-0.5 flex flex-col justify-between">
-                <div>
-                    <div class="w-10 h-10 bg-emerald-50 rounded-lg flex items-center justify-center text-emerald-600 mb-3 group-hover:scale-105 transition-transform">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
-                    </div>
-                    <h3 class="text-base font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">심규태 선임 전용</h3>
-                    <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">개인 업무 관리를 위한 전용 구글 시트입니다.</p>
-                </div>
-                <div class="text-[11px] text-slate-400 mt-4 flex items-center justify-between border-t border-slate-50 pt-2">
-                    <span>전용시트 이동 🔗</span>
-                    <span class="font-medium text-emerald-700 bg-emerald-50 px-1.5 py-0.5 rounded">개인용</span>
-                </div>
-            </a>
+<a class="group bg-white border border-slate-200 rounded-xl p-4.5 shadow-xs hover:shadow-md hover:border-blue-400 transition-all duration-300 transform hover:-translate-y-0.5 flex flex-col justify-between" href="https://docs.google.com/spreadsheets/d/1COytUD5wETOzDP7FfGuYCg26qqYCMYnSaQR2Ou0tPu4/edit?usp=sharing" rel="noopener noreferrer" target="_blank">
+<div>
+<div class="w-10 h-10 bg-blue-50 rounded-lg flex items-center justify-center text-blue-600 mb-3 group-hover:scale-105 transition-transform">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M11 3.055A9.003 9.003 0 1020.945 13H11V3.055z" stroke-linecap="round" stroke-linejoin="round"></path><path d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</div>
+<h3 class="text-base font-bold text-slate-900 group-hover:text-blue-700 transition-colors">Responding등 추출</h3>
+<p class="text-xs text-slate-500 mt-1.5 leading-relaxed"><span class="font-bold text-slate-700">&lt;신용관리팀&gt;</span>에서 추출 관리하는 구글 시트입니다.</p>
+</div>
+<div class="text-[11px] text-slate-400 mt-4 flex items-center justify-between border-t border-slate-50 pt-2">
+<span>구글시트 이동 🔗</span>
+<span class="font-medium text-blue-600 bg-blue-50 px-1.5 py-0.5 rounded">월1회</span>
+</div>
+</a>
 
-        </div>
-    </main>
-    
-    <footer class="bg-white border-t border-slate-200 py-3.5 text-center text-xs text-slate-400">
-        &copy; 2026 부서 업무지원 시스템. All rights reserved.
+
+<div class="group bg-white border border-slate-200 rounded-xl p-4.5 shadow-xs hover:shadow-md hover:border-emerald-500 transition-all duration-300 transform hover:-translate-y-0.5 flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 bg-emerald-50 rounded-lg flex items-center justify-center text-emerald-600 mb-3 group-hover:scale-105 transition-transform">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</div>
+<h3 class="text-base font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">심규태 선임 전용</h3>
+<p class="text-xs text-slate-500 mt-1.5 leading-relaxed">개인 업무 조회 및 진행 현황 관리</p>
+</div>
+
+<div class="mt-4 flex flex-col gap-2"><button class="bg-blue-600 text-white rounded-lg px-3 py-2 text-sm font-semibold cursor-pointer hover:bg-blue-700" id="workApp" type="button">업무관리 시스템 ↗</button><a class="bg-slate-100 text-slate-700 rounded-lg px-3 py-2 text-sm text-center hover:bg-slate-200" href="https://docs.google.com/spreadsheets/d/1hQOhuW3PChbD_VAgpyEyy19zVoljIq2tO5pss2m4b20/edit?usp=drive_link" rel="noopener noreferrer" target="_blank">원본 구글시트 ↗</a></div></div>
+</div>
+</main>
+<footer class="bg-white border-t border-slate-200 py-3.5 text-center text-xs text-slate-400">
+        © 2026 부서 업무지원 시스템. All rights reserved.
     </footer>
-    
-</body>
+<script>const WORK_APP_URL = 'https://script.google.com/macros/s/AKfycbyvGzVGKUZ3JAxCqw2lI70GjLiaJeLWT0KNB66eb3zpc5X-qU1Iwkv4DU_-uyTqvXEATw/exec';
+document.getElementById('workApp').addEventListener('click', () => { if (!/^https:\/\/script\.google\.com\/macros\/s\/[^/]+\/exec$/.test(WORK_APP_URL)) { alert('HTML 코드에 Apps Script 웹 앱 배포 주소를 먼저 입력해 주세요.'); return; } window.open(WORK_APP_URL, '_blank', 'noopener,noreferrer'); });</script></body>
 </html>
